@@ -1,0 +1,1 @@
+{"uuid":"c9ef2534-dccb-5473-9b6a-2a54657cc571","name":"toCamelCase should handle arrays (0)","children":["98c470c3-0112-4be1-98c5-dbf45d23fc9d"],"befores":[{"name":"Reset mocks, modules and timers (Jest)","start":1766668544559,"stop":1766668544559,"stage":"finished","status":"passed","statusDetails":{},"attachments":[],"parameters":[]}],"afters":[]}

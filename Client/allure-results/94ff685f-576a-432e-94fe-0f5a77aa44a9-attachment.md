@@ -1,0 +1,448 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Surgery Department Peradeniya General Hospital" [level=2] [ref=e8]:
+        - text: Surgery Department
+        - text: Peradeniya General Hospital
+      - generic [ref=e9]:
+        - link "Home" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "Patients Data" [ref=e11] [cursor=pointer]:
+          - /url: /patients
+        - link "Register" [ref=e12] [cursor=pointer]:
+          - /url: /register
+        - link "About us" [ref=e13] [cursor=pointer]:
+          - /url: /about-us
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin/users
+        - button "D" [ref=e15] [cursor=pointer]
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - heading "Export Patient Data" [level=2] [ref=e19]
+      - generic [ref=e20]:
+        - strong [ref=e21]: "Note:"
+        - text: All exported data is automatically anonymized. Personal identifying information (name, NIC, phone numbers, etc.) will be removed. Each record will have a unique recordId for identification. You can optionally include age, gender, and BHT by selecting them in the field selection below.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - heading "Filters" [level=3] [ref=e24]
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - generic [ref=e27]: Surgery Date From
+              - textbox [ref=e28]
+            - generic [ref=e29]:
+              - generic [ref=e30]: Surgery Date To
+              - textbox [ref=e31]
+            - generic [ref=e32]:
+              - generic [ref=e33]: Discharge Date From
+              - textbox [ref=e34]
+            - generic [ref=e35]:
+              - generic [ref=e36]: Discharge Date To
+              - textbox [ref=e37]
+            - generic [ref=e38]:
+              - generic [ref=e39]: Status
+              - combobox [ref=e40]:
+                - option "All" [selected]
+                - option "Pre-Op"
+                - option "Post-Op"
+            - generic [ref=e41]:
+              - generic [ref=e42]: Gender
+              - combobox [ref=e43]:
+                - option "All" [selected]
+                - option "Male"
+                - option "Female"
+                - option "Other"
+            - generic [ref=e44]:
+              - generic [ref=e45]: Min Age
+              - spinbutton [ref=e46]
+            - generic [ref=e47]:
+              - generic [ref=e48]: Max Age
+              - spinbutton [ref=e49]
+            - generic [ref=e50]:
+              - generic [ref=e51]: Anastomotic Leak
+              - combobox [ref=e52]:
+                - option "All" [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=e53]:
+              - generic [ref=e54]: Wound Infection
+              - combobox [ref=e55]:
+                - option "All" [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=e56]:
+              - generic [ref=e57]: Reoperation
+              - combobox [ref=e58]:
+                - option "All" [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=e59]:
+              - generic [ref=e60]: Surgery Type (contains)
+              - textbox "Search surgery type..." [ref=e61]
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - heading "Select Fields to Export" [level=3] [ref=e64]
+            - button "Select All" [ref=e65]
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]:
+                - heading "Record Identification" [level=4] [ref=e69]
+                - button "Deselect All" [ref=e70]
+              - generic [ref=e72]:
+                - checkbox "recordId (always included)" [checked] [disabled] [ref=e73]
+                - generic [ref=e74]: recordId (always included)
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - heading "Personal Details" [level=4] [ref=e77]
+                - button "Select All" [ref=e78]
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - checkbox "age" [ref=e81]
+                  - generic [ref=e82]: age
+                - generic [ref=e83]:
+                  - checkbox "gender" [ref=e84]
+                  - generic [ref=e85]: gender
+                - generic [ref=e86]:
+                  - checkbox "bht" [ref=e87]
+                  - generic [ref=e88]: bht
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - heading "Clinical Features" [level=4] [ref=e91]
+                - button "Select All" [ref=e92]
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - checkbox "bleeding" [ref=e95]
+                  - generic [ref=e96]: bleeding
+                - generic [ref=e97]:
+                  - checkbox "alteredHabits" [ref=e98]
+                  - generic [ref=e99]: alteredHabits
+                - generic [ref=e100]:
+                  - checkbox "abdominalPain" [ref=e101]
+                  - generic [ref=e102]: abdominalPain
+                - generic [ref=e103]:
+                  - checkbox "obstruction" [ref=e104]
+                  - generic [ref=e105]: obstruction
+                - generic [ref=e106]:
+                  - checkbox "anaemia" [ref=e107]
+                  - generic [ref=e108]: anaemia
+                - generic [ref=e109]:
+                  - checkbox "lossOfAppetite" [ref=e110]
+                  - generic [ref=e111]: lossOfAppetite
+                - generic [ref=e112]:
+                  - checkbox "duration" [ref=e113]
+                  - generic [ref=e114]: duration
+                - generic [ref=e115]:
+                  - checkbox "dm" [ref=e116]
+                  - generic [ref=e117]: dm
+                - generic [ref=e118]:
+                  - checkbox "dl" [ref=e119]
+                  - generic [ref=e120]: dl
+                - generic [ref=e121]:
+                  - checkbox "htn" [ref=e122]
+                  - generic [ref=e123]: htn
+                - generic [ref=e124]:
+                  - checkbox "familyHx" [ref=e125]
+                  - generic [ref=e126]: familyHx
+                - generic [ref=e127]:
+                  - checkbox "dre" [ref=e128]
+                  - generic [ref=e129]: dre
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - heading "Endoscopic Findings" [level=4] [ref=e132]
+                - button "Select All" [ref=e133]
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - checkbox "colonoscopyFinding" [ref=e136]
+                  - generic [ref=e137]: colonoscopyFinding
+                - generic [ref=e138]:
+                  - checkbox "synchronousTumor" [ref=e139]
+                  - generic [ref=e140]: synchronousTumor
+                - generic [ref=e141]:
+                  - checkbox "synchronousPolyp" [ref=e142]
+                  - generic [ref=e143]: synchronousPolyp
+                - generic [ref=e144]:
+                  - checkbox "histologyLgie" [ref=e145]
+                  - generic [ref=e146]: histologyLgie
+            - generic [ref=e147]:
+              - generic [ref=e148]:
+                - heading "CT Findings" [level=4] [ref=e149]
+                - button "Select All" [ref=e150]
+              - generic [ref=e151]:
+                - generic [ref=e152]:
+                  - checkbox "ctComments" [ref=e153]
+                  - generic [ref=e154]: ctComments
+                - generic [ref=e155]:
+                  - checkbox "ctT" [ref=e156]
+                  - generic [ref=e157]: ctT
+                - generic [ref=e158]:
+                  - checkbox "ctN" [ref=e159]
+                  - generic [ref=e160]: ctN
+                - generic [ref=e161]:
+                  - checkbox "ctM" [ref=e162]
+                  - generic [ref=e163]: ctM
+                - generic [ref=e164]:
+                  - checkbox "ctMassLocation" [ref=e165]
+                  - generic [ref=e166]: ctMassLocation
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - heading "MRI Findings" [level=4] [ref=e169]
+                - button "Select All" [ref=e170]
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - checkbox "mriPelvis" [ref=e173]
+                  - generic [ref=e174]: mriPelvis
+                - generic [ref=e175]:
+                  - checkbox "mriT" [ref=e176]
+                  - generic [ref=e177]: mriT
+                - generic [ref=e178]:
+                  - checkbox "mriN" [ref=e179]
+                  - generic [ref=e180]: mriN
+                - generic [ref=e181]:
+                  - checkbox "emvi" [ref=e182]
+                  - generic [ref=e183]: emvi
+                - generic [ref=e184]:
+                  - checkbox "crm" [ref=e185]
+                  - generic [ref=e186]: crm
+                - generic [ref=e187]:
+                  - checkbox "lateralNodes" [ref=e188]
+                  - generic [ref=e189]: lateralNodes
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - heading "Preop Investigations" [level=4] [ref=e192]
+                - button "Select All" [ref=e193]
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - checkbox "cea" [ref=e196]
+                  - generic [ref=e197]: cea
+                - generic [ref=e198]:
+                  - checkbox "hb" [ref=e199]
+                  - generic [ref=e200]: hb
+                - generic [ref=e201]:
+                  - checkbox "crp" [ref=e202]
+                  - generic [ref=e203]: crp
+                - generic [ref=e204]:
+                  - checkbox "albumin" [ref=e205]
+                  - generic [ref=e206]: albumin
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - heading "Neoadjuvant Rx" [level=4] [ref=e209]
+                - button "Select All" [ref=e210]
+              - generic [ref=e211]:
+                - generic [ref=e212]:
+                  - checkbox "neoadjuvantCrt" [ref=e213]
+                  - generic [ref=e214]: neoadjuvantCrt
+                - generic [ref=e215]:
+                  - checkbox "neoadjuvantCt" [ref=e216]
+                  - generic [ref=e217]: neoadjuvantCt
+                - generic [ref=e218]:
+                  - checkbox "startDate" [ref=e219]
+                  - generic [ref=e220]: startDate
+                - generic [ref=e221]:
+                  - checkbox "completionDate" [ref=e222]
+                  - generic [ref=e223]: completionDate
+                - generic [ref=e224]:
+                  - checkbox "restaging" [ref=e225]
+                  - generic [ref=e226]: restaging
+            - generic [ref=e227]:
+              - generic [ref=e228]:
+                - heading "Bowel Preparation" [level=4] [ref=e229]
+                - button "Select All" [ref=e230]
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - checkbox "givenOrNot" [ref=e233]
+                  - generic [ref=e234]: givenOrNot
+                - generic [ref=e235]:
+                  - checkbox "bowelPreparation" [ref=e236]
+                  - generic [ref=e237]: bowelPreparation
+                - generic [ref=e238]:
+                  - checkbox "oralAntibiotic" [ref=e239]
+                  - generic [ref=e240]: oralAntibiotic
+            - generic [ref=e241]:
+              - generic [ref=e242]:
+                - heading "Surgical Details" [level=4] [ref=e243]
+                - button "Select All" [ref=e244]
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - checkbox "dateOfSx" [ref=e247]
+                  - generic [ref=e248]: dateOfSx
+                - generic [ref=e249]:
+                  - checkbox "surgery" [ref=e250]
+                  - generic [ref=e251]: surgery
+                - generic [ref=e252]:
+                  - checkbox "openLap" [ref=e253]
+                  - generic [ref=e254]: openLap
+                - generic [ref=e255]:
+                  - checkbox "tumorLocation" [ref=e256]
+                  - generic [ref=e257]: tumorLocation
+                - generic [ref=e258]:
+                  - checkbox "imaLigation" [ref=e259]
+                  - generic [ref=e260]: imaLigation
+                - generic [ref=e261]:
+                  - checkbox "splenicFlexMobilization" [ref=e262]
+                  - generic [ref=e263]: splenicFlexMobilization
+                - generic [ref=e264]:
+                  - checkbox "anastomosisType" [ref=e265]
+                  - generic [ref=e266]: anastomosisType
+                - generic [ref=e267]:
+                  - checkbox "defunctioning" [ref=e268]
+                  - generic [ref=e269]: defunctioning
+                - generic [ref=e270]:
+                  - checkbox "surgeryDuration" [ref=e271]
+                  - generic [ref=e272]: surgeryDuration
+                - generic [ref=e273]:
+                  - checkbox "bloodLoss" [ref=e274]
+                  - generic [ref=e275]: bloodLoss
+                - generic [ref=e276]:
+                  - checkbox "otherSurgicalDetails" [ref=e277]
+                  - generic [ref=e278]: otherSurgicalDetails
+            - generic [ref=e279]:
+              - generic [ref=e280]:
+                - heading "Postop Investigation" [level=4] [ref=e281]
+                - button "Select All" [ref=e282]
+              - generic [ref=e283]:
+                - generic [ref=e284]:
+                  - checkbox "postopHb" [ref=e285]
+                  - generic [ref=e286]: postopHb
+                - generic [ref=e287]:
+                  - checkbox "postopAlbumin" [ref=e288]
+                  - generic [ref=e289]: postopAlbumin
+                - generic [ref=e290]:
+                  - checkbox "postopWCC" [ref=e291]
+                  - generic [ref=e292]: postopWCC
+                - generic [ref=e293]:
+                  - checkbox "postopCRP" [ref=e294]
+                  - generic [ref=e295]: postopCRP
+                - generic [ref=e296]:
+                  - checkbox "postopCreatinine" [ref=e297]
+                  - generic [ref=e298]: postopCreatinine
+            - generic [ref=e299]:
+              - generic [ref=e300]:
+                - heading "Tube Drains" [level=4] [ref=e301]
+                - button "Select All" [ref=e302]
+              - generic [ref=e303]:
+                - generic [ref=e304]:
+                  - checkbox "ngTubeRemoved" [ref=e305]
+                  - generic [ref=e306]: ngTubeRemoved
+                - generic [ref=e307]:
+                  - checkbox "ngTubeRemovalDate" [ref=e308]
+                  - generic [ref=e309]: ngTubeRemovalDate
+                - generic [ref=e310]:
+                  - checkbox "urinaryCatheterRemoved" [ref=e311]
+                  - generic [ref=e312]: urinaryCatheterRemoved
+                - generic [ref=e313]:
+                  - checkbox "urinaryCatheterRemovalDate" [ref=e314]
+                  - generic [ref=e315]: urinaryCatheterRemovalDate
+                - generic [ref=e316]:
+                  - checkbox "drainsRemoved" [ref=e317]
+                  - generic [ref=e318]: drainsRemoved
+                - generic [ref=e319]:
+                  - checkbox "drainsRemovalDate" [ref=e320]
+                  - generic [ref=e321]: drainsRemovalDate
+            - generic [ref=e322]:
+              - generic [ref=e323]:
+                - heading "Feeding" [level=4] [ref=e324]
+                - button "Select All" [ref=e325]
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - checkbox "commencingFeeds" [ref=e328]
+                  - generic [ref=e329]: commencingFeeds
+                - generic [ref=e330]:
+                  - checkbox "feedType" [ref=e331]
+                  - generic [ref=e332]: feedType
+                - generic [ref=e333]:
+                  - checkbox "tpnStarted" [ref=e334]
+                  - generic [ref=e335]: tpnStarted
+            - generic [ref=e336]:
+              - generic [ref=e337]:
+                - heading "Postop Events" [level=4] [ref=e338]
+                - button "Select All" [ref=e339]
+              - generic [ref=e340]:
+                - generic [ref=e341]:
+                  - checkbox "anastomoticLeak" [ref=e342]
+                  - generic [ref=e343]: anastomoticLeak
+                - generic [ref=e344]:
+                  - checkbox "reoperation" [ref=e345]
+                  - generic [ref=e346]: reoperation
+                - generic [ref=e347]:
+                  - checkbox "woundInfection" [ref=e348]
+                  - generic [ref=e349]: woundInfection
+                - generic [ref=e350]:
+                  - checkbox "otherComplications" [ref=e351]
+                  - generic [ref=e352]: otherComplications
+            - generic [ref=e353]:
+              - generic [ref=e354]:
+                - heading "Discharge" [level=4] [ref=e355]
+                - button "Select All" [ref=e356]
+              - generic [ref=e357]:
+                - generic [ref=e358]:
+                  - checkbox "dayOfDischarge" [ref=e359]
+                  - generic [ref=e360]: dayOfDischarge
+                - generic [ref=e361]:
+                  - checkbox "lengthOfStay" [ref=e362]
+                  - generic [ref=e363]: lengthOfStay
+                - generic [ref=e364]:
+                  - checkbox "dischargeDestination" [ref=e365]
+                  - generic [ref=e366]: dischargeDestination
+                - generic [ref=e367]:
+                  - checkbox "notes" [ref=e368]
+                  - generic [ref=e369]: notes
+            - generic [ref=e370]:
+              - generic [ref=e371]:
+                - heading "Pathological Details" [level=4] [ref=e372]
+                - button "Select All" [ref=e373]
+              - generic [ref=e374]:
+                - generic [ref=e375]:
+                  - checkbox "hb1" [ref=e376]
+                  - generic [ref=e377]: hb1
+                - generic [ref=e378]:
+                  - checkbox "albumin1" [ref=e379]
+                  - generic [ref=e380]: albumin1
+                - generic [ref=e381]:
+                  - checkbox "crpD1_1" [ref=e382]
+                  - generic [ref=e383]: crpD1_1
+                - generic [ref=e384]:
+                  - checkbox "crpD2_1" [ref=e385]
+                  - generic [ref=e386]: crpD2_1
+                - generic [ref=e387]:
+                  - checkbox "crpD5_1" [ref=e388]
+                  - generic [ref=e389]: crpD5_1
+                - generic [ref=e390]:
+                  - checkbox "catheter1" [ref=e391]
+                  - generic [ref=e392]: catheter1
+          - generic [ref=e393]: "Selected: 1 field(s)"
+        - generic [ref=e395]:
+          - generic [ref=e396]: Export Format
+          - generic [ref=e397]:
+            - generic [ref=e398]:
+              - radio "CSV" [checked] [ref=e399]
+              - generic [ref=e400]: CSV
+            - generic [ref=e401]:
+              - radio "JSON" [ref=e402]
+              - generic [ref=e403]: JSON
+        - generic [ref=e404]:
+          - button "Cancel" [ref=e405]
+          - button "Download Export" [ref=e406]:
+            - img [ref=e407]
+            - text: Download Export
+  - contentinfo [ref=e409]:
+    - generic [ref=e410]:
+      - generic [ref=e414]:
+        - heading "Surgery Department" [level=2] [ref=e415]
+        - heading "Peradeniya General Hospital" [level=2] [ref=e416]
+        - heading "Peradeniya" [level=4] [ref=e417]
+        - heading "Sri Lanka" [level=4] [ref=e418]
+      - generic [ref=e425]:
+        - generic [ref=e426]:
+          - heading "Phone :" [level=4] [ref=e428]
+          - generic [ref=e429]:
+            - heading "+94 (0) 81 2384848" [level=4] [ref=e430]
+            - heading "+94 (0) 81 2392070" [level=4] [ref=e431]
+            - heading "+94 (0) 81 2392900" [level=4] [ref=e432]
+        - generic [ref=e433]:
+          - heading "Extention Line - 2900" [level=4] [ref=e434]
+          - heading "perahospital@gmail.com" [level=4] [ref=e435]
+          - heading "www.PeraSurgery.lk" [level=4] [ref=e436]
+    - heading "Copyright 2025 Health Information and Research Unit - Teaching Hospital - Peradeniya, All Rights Reserved" [level=6] [ref=e438]
+```

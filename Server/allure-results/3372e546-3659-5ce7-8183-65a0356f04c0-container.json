@@ -1,0 +1,1 @@
+{"uuid":"3372e546-3659-5ce7-8183-65a0356f04c0","name":"toDatabaseCase should convert camelCase to database field names (0)","children":["c52c9db7-40b8-4933-ac6b-d575086a8423"],"befores":[{"name":"Reset mocks, modules and timers (Jest)","start":1766668544564,"stop":1766668544564,"stage":"finished","status":"passed","statusDetails":{},"attachments":[],"parameters":[]}],"afters":[]}

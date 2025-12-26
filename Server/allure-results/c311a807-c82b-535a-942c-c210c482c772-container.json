@@ -1,0 +1,1 @@
+{"uuid":"c311a807-c82b-535a-942c-c210c482c772","name":"toDatabaseCase should handle null and undefined (0)","children":["5207f4dd-4aa4-42cf-9f3d-9fcce2538e72"],"befores":[{"name":"Reset mocks, modules and timers (Jest)","start":1766668544569,"stop":1766668544569,"stage":"finished","status":"passed","statusDetails":{},"attachments":[],"parameters":[]}],"afters":[]}

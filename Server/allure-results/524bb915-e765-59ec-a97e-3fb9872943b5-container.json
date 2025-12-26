@@ -1,0 +1,1 @@
+{"uuid":"524bb915-e765-59ec-a97e-3fb9872943b5","name":"toDatabaseCase should round-trip convert correctly (0)","children":["37f07d4e-45df-45ce-a180-9f148e886827"],"befores":[{"name":"Reset mocks, modules and timers (Jest)","start":1766668544573,"stop":1766668544574,"stage":"finished","status":"passed","statusDetails":{},"attachments":[],"parameters":[]}],"afters":[]}
